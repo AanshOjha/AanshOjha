@@ -2,9 +2,9 @@
 
 <img src="./assets/banner.svg" alt="Header banner" width="100%" />
 
-<h1>Aansh Ojha</h1>
+<h1><strong>Aansh Ojha</strong></h1>
 
-<strong>AI Backend Engineer &nbsp;·&nbsp; B.Tech CSE '27</strong>
+<strong>AI Software Engineer &nbsp;·&nbsp; B.Tech CSE</strong>
 
 <p>
   Building low-latency LLM backends, autonomous agent workflows, and scalable cloud APIs with <strong>Python</strong>, <strong>FastAPI</strong>, and <strong>Azure</strong>.
@@ -28,10 +28,10 @@
 
 ### <img src="./assets/icons/about.svg" alt="" align="absmiddle" /> &nbsp;About Me
 
-- **Current:** AI Backend Intern @ **SmartCard AI** *(Nov 2025 – Present)*
+- **Current:** AI Backend Intern @ **SmartCard AI** *(Jul 2025 – Present)*
 - **Focus:** Agentic AI systems, RAG &amp; hybrid search, async APIs, cloud CI/CD
 - **Impact:** Cut LLM latency by **52%** &amp; token cost by **40%** · **200+** LeetCode solved
-- **Education:** B.Tech CSE, AKTU Lucknow *(2023–2027 · GPA 8.1)*
+- **Education:** B.Tech CSE, AKTU Lucknow *(GPA 8.1)*
 
 </td>
 <td width="50%" valign="top">
