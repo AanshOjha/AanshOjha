@@ -1,182 +1,132 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Aansh Ojha — AI Backend Engineer" width="100%"/>
+<img src="./assets/banner.svg" alt="Header banner" width="100%" />
 
-<br/>
+<h1>Aansh Ojha</h1>
 
-<p align="center">
-  <h1><strong>Software Engineer</strong></h1>
-  Building production-ready LLM applications, intelligent data pipelines, and scalable backend services with Python, FastAPI, and Azure.
-</p>
+<strong>AI Backend Engineer &nbsp;·&nbsp; B.Tech CSE '27</strong>
+
 <p>
-  ⚡ <strong>52% lower response latency</strong> — Yggdrasil AI Workspace
-
-  📉 <strong>40% lower LLM usage and cost</strong> — GitHub PR Reviewer
-
-  🧩 <strong>210+ LeetCode problems solved</strong>
+  Building low-latency LLM backends, autonomous agent workflows, and scalable cloud APIs with <strong>Python</strong>, <strong>FastAPI</strong>, and <strong>Azure</strong>.
 </p>
 
-<h1><strong>Contact & Other Profiles</strong></h1>
+<!-- Call to Actions -->
 <p>
-  <a href="https://www.linkedin.com/in/aansh-ojha"><img src="https://img.shields.io/badge/LinkedIn-0B1F4B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:aanshojha@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://drive.google.com/file/d/1tcT59n6Jcg9sSo8KcQUq2SYF87ujzKuH/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-DB0A40?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-  <a href="https://leetcode.com/u/aanshojha"><img src="https://img.shields.io/badge/LeetCode-14246B?style=for-the-badge&logo=leetcode&logoColor=FFC906" alt="LeetCode"/></a>
-  <a href="https://aanshojha.github.io"><img src="https://img.shields.io/badge/Portfolio-050A1E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://drive.google.com/file/d/1tcT59n6Jcg9sSo8KcQUq2SYF87ujzKuH/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-E11D48?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/aansh-ojha"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aansh.ojha@outlook.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=Gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://aanshojha.github.io"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=CodersRank&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/aanshojha"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-<!-- <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=DB0A40&center=true&vCenter=true&width=760&height=40&lines=Turning+messy+data+into+clean+schemas.;Cutting+LLM+latency+by+52%25%2C+one+cache+hit+at+a+time.;Box+box%3A+pipeline+is+green.+Deploying+to+Azure.;Works+on+my+machine.+Also+on+yours%2C+thanks+to+Docker." alt="Typing animation"/>
-</a> -->
-
-<!-- ───────────── RECRUITER FAST LANE ───────────── -->
-<div align="center">
-
-### 🏁 Pit Lane: the 60-second tour
-
-| Order | Section |
-|:---:|:--- |
-| **1** | [Introduction & Highlights](#profile) |
-| **2** | [Featured Projects](#grid) |
-| **3** | [Experience](#racelog) |
-| **4** | [Technical Skills](#telemetry) |
-| **5** | [Coding Profiles & Activity](#laptimes) |
-| **6** | [Contact & Résumé](#contact) |
-
-</div>
-
-<br/>
-
-<a id="profile"></a>
-<img src="./assets/sec-profile.svg" width="100%" alt="01 · Profile — Introduction & Highlights"/>
-
-```python
-class Aansh:
-    role = "Software Developer | AI Engineer"
-    focus = [
-        "Scalable backend systems",
-        "AI-powered applications",
-        "Distributed systems",
-        "Performance and reliability"
-    ]
-    stack = "Python · FastAPI · SQL · LLMs · Cloud"
-    education = "B.Tech CSE, 2027 · GPA 8.1"
-
-    def engineering_principle(self, problem):
-        return "Understand the problem, design the system, measure the impact."
-```
-
-> 🏎️ I build backends that talk to LLMs, and make sure they answer fast and don't hallucinate their way into production.
-> Think of it as *engine tuning*, but the engine is a data pipeline and the fuel is tokens.
-
-<br/>
-
-<a id="grid"></a><a id="projects"></a>
-<img src="./assets/sec-grid.svg" width="100%" alt="02 · Starting Grid — Featured Projects"/>
-
-<div align="center">
-
-<a href="https://github.com/aanshojha/yggdrasil-ai-workspace">
-  <img src="./assets/card-yggdrasil.svg" width="100%" alt="P1 · Yggdrasil AI Workspace"/>
-</a>
-
-<sub>Hybrid semantic caching (embeddings + BM25), LLM-as-a-Judge evals on an hourly Azure Functions trigger, per-user memory, skill routing, GitHub MCP, streaming. Latency went from 18.39s to 8.74s. Pit stop completed.</sub>
-
-<br/><br/>
-
-<a href="https://github.com/aanshojha/ai-pr-reviewer">
-  <img src="./assets/card-pr-reviewer.svg" width="100%" alt="P2 · AI PR Reviewer"/>
-</a>
-
-<sub>Parses the git diff, works out which lines are valid comment targets, and re-checks every AI suggestion against that set. No ghost line numbers. Drop-in GitHub Action template for any repo.</sub>
-
-<br/><br/>
-
+<!-- At-a-Glance Snapshot for Recruiters & Interviewers -->
 <table>
 <tr>
-<td width="50%" align="center">
-  <a href="https://github.com/aanshojha/algo-trading-backtesting-platform"><img src="./assets/card-trading.svg" width="100%" alt="P3 · Algo Trading & Backtesting"/></a>
+<td width="50%" valign="top">
+
+### <img src="./assets/icons/about.svg" alt="" align="absmiddle" /> &nbsp;About Me
+
+- **Current:** AI Backend Intern @ **SmartCard AI** *(Nov 2025 – Present)*
+- **Focus:** Agentic AI systems, RAG &amp; hybrid search, async APIs, cloud CI/CD
+- **Impact:** Cut LLM latency by **52%** &amp; token cost by **40%** · **200+** LeetCode solved
+- **Education:** B.Tech CSE, AKTU Lucknow *(2023–2027 · GPA 8.1)*
+
 </td>
-<td width="50%" align="center">
-  <a href="https://github.com/aanshojha/url-shortener"><img src="./assets/card-url.svg" width="100%" alt="P4 · URL Shortener"/></a>
+<td width="50%" valign="top">
+
+### <img src="./assets/icons/experience.svg" alt="" align="absmiddle" /> &nbsp;Experience @ SmartCard AI
+
+- **Universal File-to-SQL ETL:** Auto-infers schemas and creates normalized MySQL tables across SQL DBs, MongoDB, Snowflake, spreadsheets &amp; PDFs via one unified REST API.
+- **Multimodal NL-to-Widgets:** Connectors (DBs, files, audio, video, Google Sheets) powering prompt-driven charts, heatmaps, scorecards &amp; SQL cards.
+- **Automation:** 24-hour data refresh pipeline + GitHub Actions CI/CD to Azure.
+
 </td>
 </tr>
 </table>
 
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+### <img src="./assets/icons/projects.svg" alt="" align="absmiddle" /> &nbsp;Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <img src="./assets/icons/yggdrasil.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/yggdrasil-ai-workspace">Yggdrasil AI Workspace</a></strong>
+  <br/>
+  <sub>Multi-tenant SaaS AI platform with hybrid semantic caching (vector embeddings + BM25 + Redis/PostgreSQL), hourly Azure LLM-as-a-Judge evals, memory &amp; GitHub MCP.</sub>
+  <br/>
+  <sub>⚡ <strong>52% lower latency</strong> (18.39s → 8.74s) · 📉 <strong>40% lower LLM cost</strong></sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,redis,postgres,docker,react,azure" height="22" alt="FastAPI Redis PostgreSQL Docker React Azure" />
+</td>
+<td width="50%" valign="top">
+  <img src="./assets/icons/pr-reviewer.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/ai-pr-reviewer">AI PR Reviewer</a></strong>
+  <br/>
+  <sub>Drop-in GitHub Action powered by Azure AI Foundry (GPT-4.1 / GPT-5 Codex). Parses unified diffs to validate exact commentable lines, deduplicates pushes &amp; supports keyless OIDC.</sub>
+  <br/>
+  <sub>🛡️ <strong>Zero hallucinated line errors</strong> · ⚙️ <strong>Reusable CI validation</strong></sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=githubactions,python,azure,powershell" height="22" alt="GitHub Actions Python Azure PowerShell" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="./assets/icons/trading.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/algo-trading-backtesting-platform">Algo Trading &amp; Backtesting</a></strong>
+  <br/>
+  <sub>Full-stack backtesting engine featuring asynchronous strategy execution, Moving Average Crossover &amp; Bollinger Bands, and REST APIs for interactive analytics.</sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,sqlite,vue,vite" height="22" alt="FastAPI SQLite Vue Vite" />
+</td>
+<td width="50%" valign="top">
+  <img src="./assets/icons/url-shortener.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/url-shortener">Scalable URL Shortener</a></strong>
+  <br/>
+  <sub>Low-latency Base62 link shortener built with Redis read-through caching, PostgreSQL persistence, HTTPS/SSL, and IP-based rate limiting (SlowAPI) on Azure.</sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,azure" height="22" alt="FastAPI PostgreSQL Redis Azure" />
+</td>
+</tr>
+</table>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+### <img src="./assets/icons/skills.svg" alt="" align="absmiddle" /> &nbsp;Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,js,postgres,mysql,redis,docker,kubernetes,aws,azure,git,githubactions,linux" alt="Tech Stack Icons" />
 </div>
 
 <br/>
 
-<a id="racelog"></a><a id="experience"></a>
-<img src="./assets/sec-racelog.svg" width="100%" alt="03 · Race Log — Experience"/>
-
-## **🏎️ AI Backend Intern · SmartCard AI** &nbsp;·&nbsp; *Nov 2025 → Present · Remote*
-
-- 🔧 **Universal File-to-SQL ETL.** Infers schema on the fly and auto-creates normalized MySQL tables from SQL DBs, MongoDB, Snowflake, spreadsheets and PDFs. One unified REST API sits on top.
-- 🧩 **Modular connectors** for databases, files, images, audio, video and live Google Sheets, feeding a model that generates charts, heatmaps, scorecards and SQL cards from plain-English prompts.
-- 🚀 **24-hour refresh pipeline + CI/CD** with GitHub Actions deploying to Azure. Dashboards stay fresh without anyone pressing a button.
-
-## **🎓 B.Tech, Computer Science & Engineering** &nbsp;·&nbsp; *2023 → 2027* 
-- Dr. A.P.J. Abdul Kalam Technical University, Lucknow · GPA 8.1
-
-<br/>
-
-<a id="telemetry"></a><a id="skills"></a>
-<img src="./assets/sec-telemetry.svg" width="100%" alt="04 · Telemetry — Technical Skills"/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,js,docker,aws,azure,postgres,mysql,redis,git,githubactions&theme=dark" alt="languages and frameworks"/>
-
-<br/><br/>
-
-| Category | Tools and Skills |
+| Domain | Stack &amp; Capabilities |
 |:---|:---|
-| 🧠 **AI Engineering** | LLM APIs, RAG, agents, LangGraph, MCP, embeddings, evaluation |
-| ⚡ **Backend & Languages** | Python, FastAPI, Java, Spring Boot, JavaScript, SQL, asynchronous programming |
-| ☁️ **Data & Infrastructure** | PostgreSQL, MySQL, Redis, Docker, AWS, Azure, CI/CD |
-| 🏛️ **Engineering Fundamentals** | DSA, REST APIs, database design, distributed systems, system design |
+| 🤖 **AI / ML &amp; Agents** | OpenAI Response API, Google Gemini, LangChain, LangGraph, RAG, Vector Search, MCP, A2A Protocol, Context Engineering, LangSmith, OpenTelemetry, MLflow |
+| ⚡ **Backend &amp; Languages** | Python (FastAPI, Pydantic), Java (Spring Boot), JavaScript, SQL, C, Bash, Async &amp; Multithreading |
+| ☁️ **Cloud &amp; DevOps** | Azure (Functions, App Service, EntraID, AI Foundry), AWS (Lambda, Bedrock, S3, RDS, EKS), Docker, Kubernetes, GitHub Actions CI/CD, Linux |
+| 🗄️ **Databases &amp; Core CS** | PostgreSQL, MySQL, Redis, Qdrant, ChromaDB, pgvector, DSA (200+ LeetCode), System Design, Distributed Systems |
 
-</div>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-<br/>
-
-<a id="laptimes"></a><a id="activity"></a>
-<img src="./assets/sec-laptimes.svg" width="100%" alt="05 · Lap Times — Coding Profiles & Activity"/>
+### <img src="./assets/icons/stats.svg" alt="" align="absmiddle" /> &nbsp;Activity &amp; Coding Profiles
 
 <div align="center">
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=aanshojha&show_icons=true&hide_border=true&bg_color=060D24&title_color=DB0A40&icon_color=FFC906&text_color=C9D4F5&ring_color=DB0A40&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-
-<a href="https://leetcode.com/u/aanshojha">
-  <img height="220" src="https://leetcard.jacoblin.cool/aanshojha?theme=dark&font=Karla&ext=heatmap&border=0&radius=12" alt="LeetCode stats"/>
-</a>
-
-![](https://komarev.com/ghpvc/?username=aanshojha&color=red&style=for-the-badge)
-
-<br/>
-
-<sub>210+ problems solved. Time complexity is the only race where lower is faster.</sub>
-
-</div>
-
-<br/>
-
-<a id="contact"></a><a id="paddock"></a>
-<img src="./assets/sec-contact.svg" width="100%" alt="06 · Profiles & Contact — Contact & Résumé"/>
-
-<div align="center">
-
-| | | |
-|:---:|:---:|:---:|
-| 💼 [**LinkedIn**](https://www.linkedin.com/in/aansh-ojha) | 📄 [**Resume (PDF)**](https://drive.google.com/file/d/1tcT59n6Jcg9sSo8KcQUq2SYF87ujzKuH/view?usp=drive_link) | ✉️ [**Email**](mailto:aanshojha@outlook.com) |
-| 🧮 [**LeetCode**](https://leetcode.com/u/aanshojha) | 🌐 [**Portfolio**](https://aanshojha.github.io) | 🐙 [**GitHub**](https://github.com/aanshojha) |
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
+  <a href="https://leetcode.com/u/aanshojha">
+    <img src="https://leetcard.jacoblin.cool/aanshojha?theme=dark&font=Plus%20Jakarta%20Sans&ext=heatmap&border=0&radius=12" alt="Aansh Ojha LeetCode Stats" width="100%" />
+  </a>
+</td>
+<td width="50%" align="center" valign="middle">
+  <img src="./assets/profile-wordcloud.png" alt="Tech Stack and Interests Word Cloud" width="100%" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://komarev.com/ghpvc/?username=AanshOjha&color=0f172a&labelColor=1e293b&style=for-the-badge" alt="Profile Views" />
 
 </div>

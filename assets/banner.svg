@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" fill="none" role="img" aria-label="Decorative geometric header">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="60" x2="1200" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#A78BFA" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="60" x2="1200" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#2DD4BF" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#60A5FA" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="120" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="120" fill="url(#bg)"/>
+    <rect width="1200" height="120" fill="url(#grid)"/>
+    <ellipse cx="600" cy="60" rx="460" ry="90" fill="url(#glowCenter)"/>
+
+    <!-- Flowing signal curves -->
+    <path d="M0 78 C 180 28, 320 104, 520 56 C 700 12, 860 98, 1040 46 C 1110 26, 1160 44, 1200 58" stroke="url(#wave1)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M0 44 C 190 92, 360 22, 560 66 C 740 104, 910 26, 1090 74 C 1140 86, 1175 74, 1200 66" stroke="url(#wave2)" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+    <path d="M120 102 C 300 72, 440 30, 600 60 C 760 90, 900 42, 1080 22" stroke="url(#wave1)" stroke-width="1" stroke-opacity="0.35"/>
+
+    <!-- Minimal geometric nodes -->
+    <g>
+      <line x1="220" y1="53" x2="365" y2="76" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="365" y1="76" x2="520" y2="56" stroke="#818CF8" stroke-opacity="0.25" stroke-width="1"/>
+      <line x1="520" y1="56" x2="680" y2="42" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="680" y1="42" x2="845" y2="72" stroke="#A78BFA" stroke-opacity="0.25" stroke-width="1"/>
+      <line x1="845" y1="72" x2="995" y2="50" stroke="#A78BFA" stroke-opacity="0.22" stroke-width="1"/>
+
+      <circle cx="220" cy="53" r="3.5" fill="#38BDF8" fill-opacity="0.85"/>
+      <circle cx="365" cy="76" r="4.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+      <circle cx="520" cy="56" r="5" fill="#818CF8"/>
+      <circle cx="520" cy="56" r="10" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.2"/>
+      <circle cx="680" cy="42" r="4.5" fill="#0F172A" stroke="#A78BFA" stroke-width="1.8"/>
+      <circle cx="845" cy="72" r="4" fill="#A78BFA" fill-opacity="0.9"/>
+      <circle cx="995" cy="50" r="3.5" fill="#2DD4BF" fill-opacity="0.85"/>
+    </g>
+
+    <!-- Subtle corner tech brackets -->
+    <path d="M24 34 L24 20 L38 20" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M1176 86 L1176 100 L1162 100" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="13.5" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
