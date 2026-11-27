@@ -4,7 +4,7 @@
 
 <!-- Call to Actions -->
 <p>
-  <a href="https://drive.google.com/file/d/1tcT59n6Jcg9sSo8KcQUq2SYF87ujzKuH/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-E11D48?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1tcT59n6Jcg9sSo8KcQUq2SYF87ujzKuH/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-E11D48?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/aansh-ojha"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:aansh.ojha@outlook.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=Gmail&logoColor=38BDF8" alt="Email" /></a>
   <a href="https://aanshojha.github.io"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=CodersRank&logoColor=white" alt="Portfolio" /></a>
@@ -45,7 +45,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <img src="./assets/icons/yggdrasil.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/yggdrasil-ai-workspace">Yggdrasil AI Workspace</a></strong>
+  <img src="./assets/icons/yggdrasil.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/Yggdrasil-AI">Yggdrasil AI Workspace</a></strong>
   <br/>
   <sub>Multi-tenant SaaS AI platform with hybrid semantic caching (vector embeddings + BM25 + Redis/PostgreSQL), hourly Azure LLM-as-a-Judge evals, memory &amp; GitHub MCP.</sub>
   <br/>
@@ -54,7 +54,7 @@
   <img src="https://skillicons.dev/icons?i=fastapi,redis,postgres,docker,react,azure" height="22" alt="FastAPI Redis PostgreSQL Docker React Azure" />
 </td>
 <td width="50%" valign="top">
-  <img src="./assets/icons/pr-reviewer.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/ai-pr-reviewer">AI PR Reviewer</a></strong>
+  <img src="./assets/icons/pr-reviewer.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/github-pr-review">AI PR Reviewer</a></strong>
   <br/>
   <sub>Drop-in GitHub Action powered by Azure AI Foundry (GPT-4.1 / GPT-5 Codex). Parses unified diffs to validate exact commentable lines, deduplicates pushes &amp; supports keyless OIDC.</sub>
   <br/>
@@ -65,14 +65,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img src="./assets/icons/trading.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/algo-trading-backtesting-platform">Algo Trading &amp; Backtesting</a></strong>
+  <img src="./assets/icons/trading.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/AlgoTrade">Algo Trading &amp; Backtesting</a></strong>
   <br/>
   <sub>Full-stack backtesting engine featuring asynchronous strategy execution, Moving Average Crossover &amp; Bollinger Bands, and REST APIs for interactive analytics.</sub>
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=fastapi,sqlite,vue,vite" height="22" alt="FastAPI SQLite Vue Vite" />
 </td>
 <td width="50%" valign="top">
-  <img src="./assets/icons/url-shortener.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/url-shortener">Scalable URL Shortener</a></strong>
+  <img src="./assets/icons/url-shortener.svg" alt="" align="absmiddle" /> &nbsp;<strong><a href="https://github.com/AanshOjha/URL-Shortener">Scalable URL Shortener</a></strong>
   <br/>
   <sub>Low-latency Base62 link shortener built with Redis read-through caching, PostgreSQL persistence, HTTPS/SSL, and IP-based rate limiting (SlowAPI) on Azure.</sub>
   <br/><br/>
