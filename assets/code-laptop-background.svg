@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="bg-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <!-- Embedded Standalone CSS Animations & Styles -->
+        <style>
+          /* Base typography for standalone SVG rendering */
+          .code-token {
+            font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            user-select: none;
+          }
+
+          /* Continuous upward &amp; outward drift streams from laptop screen */
+          @keyframes floatUpLeftSlow {
+            0% {
+              transform: translate(0px, 0px) scale(0.82);
+              opacity: 0;
+            }
+            15% {
+              opacity: var(--peak-opacity, 0.24);
+            }
+            75% {
+              opacity: var(--peak-opacity, 0.24);
+            }
+            100% {
+              transform: translate(-260px, -460px) scale(1.08);
+              opacity: 0;
+            }
+          }
+
+          @keyframes floatUpCenterMed {
+            0% {
+              transform: translate(0px, 0px) scale(0.85);
+              opacity: 0;
+            }
+            14% {
+              opacity: var(--peak-opacity, 0.28);
+            }
+            78% {
+              opacity: var(--peak-opacity, 0.22);
+            }
+            100% {
+              transform: translate(-110px, -510px) scale(1.06);
+              opacity: 0;
+            }
+          }
+
+          @keyframes floatUpRightDrift {
+            0% {
+              transform: translate(0px, 0px) scale(0.8);
+              opacity: 0;
+            }
+            18% {
+              opacity: var(--peak-opacity, 0.22);
+            }
+            80% {
+              opacity: var(--peak-opacity, 0.18);
+            }
+            100% {
+              transform: translate(85px, -470px) scale(1.04);
+              opacity: 0;
+            }
+          }
+
+          @keyframes floatWideArc {
+            0% {
+              transform: translate(0px, 0px) scale(0.75);
+              opacity: 0;
+            }
+            18% {
+              opacity: var(--peak-opacity, 0.18);
+            }
+            75% {
+              opacity: var(--peak-opacity, 0.14);
+            }
+            100% {
+              transform: translate(-440px, -380px) scale(1.02);
+              opacity: 0;
+            }
+          }
+
+          @keyframes particleRise {
+            0% {
+              transform: translate(0px, 0px) scale(0.5);
+              opacity: 0;
+            }
+            25% {
+              opacity: 0.45;
+            }
+            75% {
+              opacity: 0.25;
+            }
+            100% {
+              transform: translate(-90px, -340px) scale(1.2);
+              opacity: 0;
+            }
+          }
+
+          @keyframes screenPulse {
+            0%, 100% {
+              opacity: 0.55;
+            }
+            50% {
+              opacity: 0.85;
+            }
+          }
+
+          @keyframes cursorBlink {
+            0%, 49% {
+              opacity: 0.9;
+            }
+            50%, 100% {
+              opacity: 0.08;
+            }
+          }
+
+          @keyframes laptopFloat {
+            0%, 100% {
+              transform: translateY(0px);
+            }
+            50% {
+              transform: translateY(-6px);
+            }
+          }
+
+          @keyframes scanlineSweep {
+            0% {
+              transform: translateY(0px);
+              opacity: 0;
+            }
+            20% {
+              opacity: 0.35;
+            }
+            80% {
+              opacity: 0.35;
+            }
+            100% {
+              transform: translateY(-150px);
+              opacity: 0;
+            }
+          }
+
+          .stream-left {
+            animation: floatUpLeftSlow var(--dur, 14s) linear infinite;
+            animation-delay: var(--delay, 0s);
+          }
+
+          .stream-center {
+            animation: floatUpCenterMed var(--dur, 12s) linear infinite;
+            animation-delay: var(--delay, 0s);
+          }
+
+          .stream-right {
+            animation: floatUpRightDrift var(--dur, 15s) linear infinite;
+            animation-delay: var(--delay, 0s);
+          }
+
+          .stream-wide {
+            animation: floatWideArc var(--dur, 18s) linear infinite;
+            animation-delay: var(--delay, 0s);
+          }
+
+          .particle {
+            animation: particleRise var(--dur, 10s) ease-in-out infinite;
+            animation-delay: var(--delay, 0s);
+          }
+
+          .laptop-group {
+            animation: laptopFloat 7s ease-in-out infinite;
+          }
+
+          .screen-glow {
+            animation: screenPulse 4.5s ease-in-out infinite;
+          }
+
+          .blink-cursor {
+            animation: cursorBlink 1.1s steps(1, end) infinite;
+          }
+
+          .scanline {
+            animation: scanlineSweep 5s linear infinite;
+          }
+
+          /* Respect user reduced motion preference */
+          @media (prefers-reduced-motion: reduce) {
+            .stream-left, .stream-center, .stream-right, .stream-wide,
+            .particle, .laptop-group, .screen-glow, .blink-cursor, .scanline {
+              animation: none !important;
+            }
+          }
+        </style>
+
+        <!-- Background Deep Slate / Navy Gradient -->
+        <linearGradient id="bgBaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#070b14"/>
+          <stop offset="50%" stop-color="#0b1222"/>
+          <stop offset="100%" stop-color="#0f172a"/>
+        </linearGradient>
+
+        <!-- Ambient Glow Behind Laptop -->
+        <radialGradient id="laptopAura" cx="76%" cy="74%" r="48%">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+          <stop offset="35%" stop-color="#6366f1" stop-opacity="0.11"/>
+          <stop offset="70%" stop-color="#0f172a" stop-opacity="0.02"/>
+          <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+        </radialGradient>
+
+        <!-- Secondary Subtle Violet Ambient Accent -->
+        <radialGradient id="topAccentGlow" cx="62%" cy="18%" r="42%">
+          <stop offset="0%" stop-color="#818cf8" stop-opacity="0.09"/>
+          <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+        </radialGradient>
+
+        <!-- Projection Light Beam Rising from Laptop Screen -->
+        <linearGradient id="beamGrad" x1="50%" y1="100%" x2="35%" y2="0%">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+          <stop offset="45%" stop-color="#818cf8" stop-opacity="0.07"/>
+          <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+        </linearGradient>
+
+        <!-- Laptop Screen Fill Gradient -->
+        <linearGradient id="screenFill" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#0f1d36" stop-opacity="0.92"/>
+          <stop offset="100%" stop-color="#091124" stop-opacity="0.96"/>
+        </linearGradient>
+
+        <!-- Laptop Chassis Gradient -->
+        <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#1e293b" stop-opacity="0.72"/>
+          <stop offset="100%" stop-color="#0f172a" stop-opacity="0.88"/>
+        </linearGradient>
+
+        <!-- Wireframe Edge Stroke Gradient -->
+        <linearGradient id="wireStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+          <stop offset="50%" stop-color="#818cf8" stop-opacity="0.55"/>
+          <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+        </linearGradient>
+
+        <!-- Soft Glow Filter -->
+        <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="6" result="blur"/>
+          <feMerge>
+            <feMergeNode in="blur"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+
+        <!-- Subtle Dot Grid Pattern -->
+        <pattern id="dotGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.11"/>
+        </pattern>
+
+        <!-- Readability Vignette Gradient (Protects Left/Center Text Zone) -->
+        <radialGradient id="readabilityVignette" cx="72%" cy="68%" r="72%">
+          <stop offset="0%" stop-color="#070b14" stop-opacity="0.08"/>
+          <stop offset="55%" stop-color="#070b14" stop-opacity="0.52"/>
+          <stop offset="100%" stop-color="#050810" stop-opacity="0.88"/>
+        </radialGradient>
+
+        <!-- Clip Path for Laptop Screen Interior -->
+        <clipPath id="screenClip">
+          <polygon points="894,548 1244,506 1266,684 916,726"/>
+        </clipPath>
+      </defs>
+
+      <!-- 1. Base Background & Ambient Glows -->
+      <rect width="1440" height="900" fill="url(#bgBaseGrad)"/>
+      <rect width="1440" height="900" fill="url(#dotGrid)"/>
+      <rect width="1440" height="900" fill="url(#laptopAura)"/>
+      <rect width="1440" height="900" fill="url(#topAccentGlow)"/>
+
+      <!-- Subtle Architectural Circuit / Orbit Arcs -->
+      <g stroke="#38bdf8" stroke-opacity="0.06" fill="none" stroke-width="1">
+        <path d="M 650,900 Q 920,620 1440,560"/>
+        <path d="M 520,900 Q 860,520 1440,420"/>
+        <circle cx="1090" cy="640" r="290" stroke-dasharray="4 10"/>
+        <circle cx="1090" cy="640" r="430" stroke-dasharray="2 14" stroke="#818cf8" stroke-opacity="0.05"/>
+      </g>
+
+      <!-- 2. Volumetric Projection Cone Rising from Laptop Screen -->
+      <polygon points="890,552 1248,504 1420,20 440,110" fill="url(#beamGrad)" class="screen-glow"/>
+
+      <!-- 3. Flowing Code Streams (Background / Deep Parallax Layer - Lower Opacity, Slower) -->
+      <g id="code-layer-back">
+        <!-- Wide Leftward Drifting Tokens -->
+        <g transform="translate(960, 560)">
+          <text class="code-token stream-wide" style="--dur: 21s; --delay: -2s; --peak-opacity: 0.13;" font-size="13" fill="#94a3b8">import { stream } from 'core'</text>
+        </g>
+        <g transform="translate(1030, 540)">
+          <text class="code-token stream-wide" style="--dur: 24s; --delay: -9s; --peak-opacity: 0.11;" font-size="12" fill="#818cf8">01001101 01101111</text>
+        </g>
+        <g transform="translate(990, 580)">
+          <text class="code-token stream-wide" style="--dur: 19s; --delay: -15s; --peak-opacity: 0.12;" font-size="13" fill="#38bdf8">async function init()</text>
+        </g>
+        <g transform="translate(1070, 530)">
+          <text class="code-token stream-left" style="--dur: 18s; --delay: -5s; --peak-opacity: 0.12;" font-size="12" fill="#64748b">export default App;</text>
+        </g>
+
+        <!-- Glowing Syntax Bar Pills (Representing Flowing Code Lines) -->
+        <g transform="translate(940, 570)">
+          <g class="stream-left" style="--dur: 16s; --delay: -1s; --peak-opacity: 0.2;">
+            <rect x="0" y="0" width="54" height="5" rx="2.5" fill="#38bdf8"/>
+            <rect x="62" y="0" width="28" height="5" rx="2.5" fill="#818cf8"/>
+          </g>
+        </g>
+        <g transform="translate(1050, 550)">
+          <g class="stream-center" style="--dur: 15s; --delay: -6s; --peak-opacity: 0.18;">
+            <rect x="0" y="0" width="38" height="5" rx="2.5" fill="#34d399"/>
+            <rect x="46" y="0" width="66" height="5" rx="2.5" fill="#38bdf8"/>
+          </g>
+        </g>
+        <g transform="translate(1160, 535)">
+          <g class="stream-right" style="--dur: 17s; --delay: -11s; --peak-opacity: 0.16;">
+            <rect x="0" y="0" width="44" height="4" rx="2" fill="#c084fc"/>
+            <rect x="52" y="0" width="32" height="4" rx="2" fill="#94a3b8"/>
+          </g>
+        </g>
+        <g transform="translate(1010, 560)">
+          <g class="stream-wide" style="--dur: 20s; --delay: -13s; --peak-opacity: 0.15;">
+            <rect x="0" y="0" width="70" height="4" rx="2" fill="#818cf8"/>
+            <rect x="78" y="0" width="22" height="4" rx="2" fill="#38bdf8"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- 4. Flowing Code Streams (Midground Layer - Crisp & Balanced) -->
+      <g id="code-layer-mid">
+        <g transform="translate(950, 565)">
+          <text class="code-token stream-left" style="--dur: 13.5s; --delay: -0.5s; --peak-opacity: 0.28;" font-size="16" fill="#38bdf8">const</text>
+        </g>
+        <g transform="translate(1020, 550)">
+          <text class="code-token stream-center" style="--dur: 12.5s; --delay: -3.2s; --peak-opacity: 0.30;" font-size="18" fill="#818cf8">=&gt;</text>
+        </g>
+        <g transform="translate(1090, 540)">
+          <text class="code-token stream-center" style="--dur: 14s; --delay: -7.5s; --peak-opacity: 0.26;" font-size="15" fill="#34d399">async</text>
+        </g>
+        <g transform="translate(1150, 530)">
+          <text class="code-token stream-right" style="--dur: 15s; --delay: -2.1s; --peak-opacity: 0.26;" font-size="17" fill="#38bdf8">&lt;/&gt;</text>
+        </g>
+        <g transform="translate(990, 575)">
+          <text class="code-token stream-left" style="--dur: 15.5s; --delay: -8.8s; --peak-opacity: 0.24;" font-size="15" fill="#c084fc">{ ...props }</text>
+        </g>
+        <g transform="translate(1120, 545)">
+          <text class="code-token stream-right" style="--dur: 13s; --delay: -6.4s; --peak-opacity: 0.25;" font-size="14" fill="#e2e8f0">return true;</text>
+        </g>
+        <g transform="translate(1045, 565)">
+          <text class="code-token stream-center" style="--dur: 11.5s; --delay: -9.8s; --peak-opacity: 0.28;" font-size="16" fill="#38bdf8">fn()</text>
+        </g>
+        <g transform="translate(930, 580)">
+          <text class="code-token stream-left" style="--dur: 16s; --delay: -12s; --peak-opacity: 0.22;" font-size="14" fill="#34d399">await fetch()</text>
+        </g>
+        <g transform="translate(1190, 525)">
+          <text class="code-token stream-right" style="--dur: 14.5s; --delay: -10.5s; --peak-opacity: 0.22;" font-size="15" fill="#818cf8">[0, 1]</text>
+        </g>
+        <g transform="translate(1070, 560)">
+          <text class="code-token stream-left" style="--dur: 14s; --delay: -4.2s; --peak-opacity: 0.24;" font-size="15" fill="#7dd3fc">Promise&lt;T&gt;</text>
+        </g>
+        <g transform="translate(1005, 545)">
+          <text class="code-token stream-center" style="--dur: 13s; --delay: -1.6s; --peak-opacity: 0.22;" font-size="14" fill="#94a3b8">===</text>
+        </g>
+        <g transform="translate(1135, 550)">
+          <text class="code-token stream-center" style="--dur: 16.5s; --delay: -13.2s; --peak-opacity: 0.24;" font-size="16" fill="#c084fc">{ }</text>
+        </g>
+      </g>
+
+      <!-- 5. Flowing Code Streams (Foreground Accent Layer - Subtle Glowing Tokens & Particles) -->
+      <g id="code-layer-front">
+        <g transform="translate(975, 555)">
+          <text class="code-token stream-left" style="--dur: 11s; --delay: -5.5s; --peak-opacity: 0.34;" font-size="20" fill="#38bdf8" filter="url(#softGlow)">&lt;/&gt;</text>
+        </g>
+        <g transform="translate(1095, 535)">
+          <text class="code-token stream-center" style="--dur: 10.5s; --delay: -2.8s; --peak-opacity: 0.32;" font-size="19" fill="#818cf8" filter="url(#softGlow)">{ }</text>
+        </g>
+        <g transform="translate(1175, 520)">
+          <text class="code-token stream-right" style="--dur: 12s; --delay: -8.0s; --peak-opacity: 0.30;" font-size="17" fill="#34d399">0x1F</text>
+        </g>
+
+        <!-- Glowing Syntax Pill Streams -->
+        <g transform="translate(1035, 555)">
+          <g class="stream-left" style="--dur: 12s; --delay: -7s; --peak-opacity: 0.32;">
+            <rect x="0" y="0" width="26" height="6" rx="3" fill="#c084fc"/>
+            <rect x="34" y="0" width="52" height="6" rx="3" fill="#38bdf8"/>
+          </g>
+        </g>
+        <g transform="translate(1115, 545)">
+          <g class="stream-center" style="--dur: 11s; --delay: -4.4s; --peak-opacity: 0.3;">
+            <rect x="0" y="0" width="42" height="5" rx="2.5" fill="#34d399"/>
+            <rect x="50" y="0" width="20" height="5" rx="2.5" fill="#e2e8f0"/>
+          </g>
+        </g>
+
+        <!-- Floating Geometric & Energy Micro-Particles -->
+        <g transform="translate(960, 560)">
+          <circle class="particle" style="--dur: 9s; --delay: -1s;" r="2.2" fill="#38bdf8"/>
+        </g>
+        <g transform="translate(1040, 545)">
+          <circle class="particle" style="--dur: 11s; --delay: -3.5s;" r="1.8" fill="#818cf8"/>
+        </g>
+        <g transform="translate(1120, 530)">
+          <circle class="particle" style="--dur: 8.5s; --delay: -6s;" r="2.5" fill="#34d399"/>
+        </g>
+        <g transform="translate(1190, 525)">
+          <rect class="particle" style="--dur: 10s; --delay: -2s;" width="4" height="4" rx="1" fill="#38bdf8"/>
+        </g>
+        <g transform="translate(1000, 570)">
+          <rect class="particle" style="--dur: 12s; --delay: -8s;" width="3.5" height="3.5" rx="0.8" fill="#c084fc"/>
+        </g>
+        <g transform="translate(1080, 550)">
+          <circle class="particle" style="--dur: 9.5s; --delay: -4.8s;" r="2" fill="#7dd3fc"/>
+        </g>
+      </g>
+
+      <!-- 6. Sleek Minimalist Wireframe / Glass Laptop (Bottom-Right Safe Position) -->
+      <g class="laptop-group" opacity="0.92">
+        <!-- Soft Ground Shadow Beneath Laptop -->
+        <ellipse cx="1075" cy="832" rx="235" ry="34" fill="#020617" fill-opacity="0.65"/>
+        <ellipse cx="1075" cy="825" rx="185" ry="20" fill="#38bdf8" fill-opacity="0.08" filter="url(#softGlow)"/>
+
+        <!-- Laptop Lid / Display Outer Frame (2.5D Perspective) -->
+        <polygon points="882,538 1254,494 1278,694 906,738" fill="url(#chassisGrad)" stroke="url(#wireStroke)" stroke-width="2" stroke-linejoin="round"/>
+
+        <!-- Inner Display Bezel & Screen Surface -->
+        <polygon points="894,548 1244,506 1266,684 916,726" fill="url(#screenFill)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+
+        <!-- Tiny Webcam Dot on Top Bezel -->
+        <circle cx="1069" cy="521" r="2.2" fill="#38bdf8" fill-opacity="0.55"/>
+
+        <!-- Animated Code Editor UI Inside Laptop Screen -->
+        <g clip-path="url(#screenClip)">
+          <!-- Subtle Editor Window Header Dots -->
+          <g transform="translate(912, 560) rotate(-6.8)">
+            <circle cx="0" cy="0" r="3" fill="#f87171" fill-opacity="0.55"/>
+            <circle cx="11" cy="0" r="3" fill="#fbbf24" fill-opacity="0.55"/>
+            <circle cx="22" cy="0" r="3" fill="#34d399" fill-opacity="0.55"/>
+
+            <!-- Sidebar Divider -->
+            <line x1="-10" y1="12" x2="340" y2="12" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
+            <line x1="42" y1="12" x2="42" y2="180" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1"/>
+
+            <!-- Sidebar File Tree Lines -->
+            <rect x="0" y="24" width="28" height="4" rx="2" fill="#64748b" fill-opacity="0.4"/>
+            <rect x="6" y="36" width="24" height="4" rx="2" fill="#38bdf8" fill-opacity="0.45"/>
+            <rect x="6" y="48" width="20" height="4" rx="2" fill="#64748b" fill-opacity="0.35"/>
+            <rect x="6" y="60" width="26" height="4" rx="2" fill="#64748b" fill-opacity="0.3"/>
+            <rect x="0" y="74" width="22" height="4" rx="2" fill="#818cf8" fill-opacity="0.4"/>
+
+            <!-- Main Editor Syntax Lines -->
+            <rect x="58" y="24" width="44" height="5" rx="2.5" fill="#c084fc" fill-opacity="0.65"/>
+            <rect x="110" y="24" width="76" height="5" rx="2.5" fill="#38bdf8" fill-opacity="0.55"/>
+            <rect x="194" y="24" width="38" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.4"/>
+
+            <rect x="70" y="40" width="32" height="5" rx="2.5" fill="#38bdf8" fill-opacity="0.6"/>
+            <rect x="110" y="40" width="96" height="5" rx="2.5" fill="#34d399" fill-opacity="0.5"/>
+
+            <rect x="70" y="56" width="60" height="5" rx="2.5" fill="#818cf8" fill-opacity="0.55"/>
+            <rect x="138" y="56" width="46" height="5" rx="2.5" fill="#38bdf8" fill-opacity="0.45"/>
+            <rect x="192" y="56" width="62" height="5" rx="2.5" fill="#64748b" fill-opacity="0.4"/>
+
+            <rect x="84" y="72" width="48" height="5" rx="2.5" fill="#c084fc" fill-opacity="0.55"/>
+            <rect x="140" y="72" width="84" height="5" rx="2.5" fill="#38bdf8" fill-opacity="0.6"/>
+
+            <rect x="84" y="88" width="110" height="5" rx="2.5" fill="#34d399" fill-opacity="0.45"/>
+            <rect x="202" y="88" width="28" height="5" rx="2.5" fill="#818cf8" fill-opacity="0.55"/>
+
+            <rect x="70" y="104" width="52" height="5" rx="2.5" fill="#38bdf8" fill-opacity="0.55"/>
+            <rect x="130" y="104" width="42" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.4"/>
+            <!-- Blinking Terminal Cursor -->
+            <rect x="178" y="102" width="6" height="10" rx="1.5" fill="#38bdf8" class="blink-cursor"/>
+
+            <rect x="58" y="122" width="26" height="5" rx="2.5" fill="#c084fc" fill-opacity="0.5"/>
+          </g>
+
+          <!-- Subtle Sweeping Scanline Reflection on Screen -->
+          <rect x="880" y="690" width="410" height="16" fill="#38bdf8" fill-opacity="0.12" class="scanline"/>
+        </g>
+
+        <!-- Laptop Hinge Glow Accent -->
+        <line x1="910" y1="737" x2="1274" y2="694" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="2"/>
+
+        <!-- Laptop Keyboard Deck / Base (Perspective Trapezoid) -->
+        <polygon points="906,738 1278,694 1348,772 856,826" fill="url(#chassisGrad)" stroke="url(#wireStroke)" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- Front Edge Thickness of Laptop Base -->
+        <polygon points="856,826 1348,772 1344,782 862,836" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" stroke-linejoin="round"/>
+
+        <!-- Minimalist Wireframe Keyboard Grid Rows -->
+        <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+          <line x1="922" y1="752" x2="1264" y2="712"/>
+          <line x1="912" y1="766" x2="1276" y2="724"/>
+          <line x1="902" y1="780" x2="1288" y2="736"/>
+          <line x1="892" y1="794" x2="1300" y2="748"/>
+        </g>
+
+        <!-- Minimalist Trackpad Outline -->
+        <polygon points="1034,786 1152,772 1168,796 1044,810" fill="#38bdf8" fill-opacity="0.04" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.1"/>
+      </g>
+
+      <!-- 7. Baked-In Contrast & Vignette Overlay (Dynamically Updated by Slider) -->
+      <rect id="svg-contrast-overlay" width="1440" height="900" fill="url(#readabilityVignette)" fill-opacity="0.55"/>
+    </svg>

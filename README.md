@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Header banner" width="100%" />
-
-<h1><strong>Aansh Ojha</strong></h1>
-
-<strong>AI Software Engineer &nbsp;·&nbsp; B.Tech CSE</strong>
-
-<p>
-  Building low-latency LLM backends, autonomous agent workflows, and scalable cloud APIs with <strong>Python</strong>, <strong>FastAPI</strong>, and <strong>Azure</strong>.
-</p>
+<img src="./assets/hero.svg" alt="Aansh Ojha — AI Software Engineer · B.Tech CSE. Building low-latency LLM backends, autonomous agent workflows, and scalable cloud APIs with Python, FastAPI, and Azure." width="100%" />
 
 <!-- Call to Actions -->
 <p>
