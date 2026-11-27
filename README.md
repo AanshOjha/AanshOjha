@@ -7,7 +7,7 @@
   <a href="https://drive.google.com/file/d/1tcT59n6Jcg9sSo8KcQUq2SYF87ujzKuH/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-E11D48?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/aansh-ojha"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:aansh.ojha@outlook.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=Gmail&logoColor=38BDF8" alt="Email" /></a>
-  <a href="https://aanshojha.github.io"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=CodersRank&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://aansh-ojha-portfolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=CodersRank&logoColor=white" alt="Portfolio" /></a>
   <a href="https://leetcode.com/u/aanshojha"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
 
